@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Local environment
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# Data files (private — contains LP info, deal data, etc.)
+# Migration script reads these locally and writes to KV in prod.
+data/*.json
+data/*.lock
+data/*.error
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Vercel
+.vercel/
+
+# Claude Code per-project settings
+.claude/settings.local.json
